@@ -3,7 +3,7 @@
 ### Product-minded Data Analyst · AI Product Builder · Data-to-Product Thinker
 
 <p>
-  <a href="https://gowseikvadivel.github.io/Gowseik_Portfolio/"><img src="https://img.shields.io/badge/Explore-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://gowseik.github.io/Gowseik_Portfolio/"><img src="https://img.shields.io/badge/Explore-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/gowseik-v-369b7620b/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:gowseik.v@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="tel:+916381469744"><img src="https://img.shields.io/badge/Call-+91%206381469744-16A34A?style=for-the-badge&logo=phone&logoColor=white" alt="Call" /></a>
@@ -70,7 +70,7 @@ I'm currently building toward **Product Management and AI Product Management** r
 ## Let's Connect
 
 <p>
-  <a href="https://gowseikvadivel.github.io/Gowseik_Portfolio/">Portfolio</a> ·
+  <a href="https://gowseik.github.io/Gowseik_Portfolio/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/gowseik-v-369b7620b/">LinkedIn</a> ·
   <a href="mailto:gowseik.v@gmail.com">Email</a>
 </p>
